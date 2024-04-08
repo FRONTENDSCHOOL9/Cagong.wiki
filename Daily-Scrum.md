@@ -11,7 +11,7 @@
 - 기타 라이브러리: Swiper, react-hook-form, prop-types
 
 ## 개발 환경 세팅
-* 프로젝트 시작을 위한 기본 세팅
+- 프로젝트 시작을 위한 기본 세팅
 - 폴더 및 파일명 작성, 구축
 - 서비스 플로우 조성 : React Routing
 
